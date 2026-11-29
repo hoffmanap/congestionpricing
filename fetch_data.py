@@ -68,8 +68,3 @@ with open("data.json", "w") as f:
     json.dump(all_rows, f)
 
 print(f"Total rows written to data.json: {len(all_rows)}")
-
-with open("data.json", "w") as f:
-    json.dump(all_rows, f)
-
-print(f"Total rows written to data.json: {len(all_rows)}")

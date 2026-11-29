@@ -6,6 +6,10 @@ import os
 with open('data.json', 'r') as f:
     data = json.load(f)
 
+if not data:
+    print("data.json is empty -- nothing new to summarize this run.")
+    raise SystemExit(0)
+
 df = pd.DataFrame(data)
 df['toll_hour'] = pd.to_datetime(df['toll_hour'])
 
